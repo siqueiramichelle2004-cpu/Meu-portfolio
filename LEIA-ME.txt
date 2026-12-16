@@ -1,13 +1,35 @@
-Portfólio — Michelle Siqueira Mendes
-Este projeto foi desenvolvido como parte dos meus estudos em Desenvolvimento Front-end no Programa Trilhas.
-O site apresenta um pouco sobre mim, meus estudos e meus primeiros passos na programação. Utilizei HTML para estruturar as páginas e CSS para trabalhar o visual, as cores e a organização dos conteúdos.
-Arquivos do projeto
-index.html — página inicial do portfólio.
-sobre.html — página com informações sobre mim.
-projetos.html — página para apresentar meus projetos.
-style.css — arquivo responsável pelos estilos do site.
-img/ — pasta destinada à foto de perfil.
 
-Sobre o projeto
-Escolhi tons de lilás e rosa para a identidade visual. Como estou começando na área, este portfólio também serve para acompanhar meu aprendizado e reunir os trabalhos que desenvolver ao longo do curso.
-Pretendo atualizar a página conforme adquirir novos conhecimentos e criar outros projetos.
+PORTFÓLIO — MICHELLE SIQUEIRA MENDES
+
+Este projeto foi desenvolvido durante meus estudos de Desenvolvimento Front-end no Programa Trilhas.
+
+O portfólio apresenta um pouco sobre mim, minha trajetória de aprendizagem, meus projetos e certificados. Também reúne alguns dos trabalhos que desenvolvi durante minha formação.
+
+ARQUIVOS DO PROJETO
+
+index.html — página inicial do portfólio.
+sobre.html — página com informações sobre minha trajetória.
+projetos.html — página de apresentação dos projetos desenvolvidos.
+style.css — arquivo responsável pelos estilos, cores e organização visual.
+img/ — pasta destinada às imagens utilizadas no site.
+
+TECNOLOGIAS UTILIZADAS
+
+HTML5
+CSS3
+
+PROJETOS APRESENTADOS
+
+Meu primeiro portfólio — site pessoal desenvolvido com HTML e CSS.
+
+Formulário de Inscrição — projeto desenvolvido durante o Programa Trilhas, utilizando HTML, CSS e JavaScript.
+
+SOBRE O PROJETO
+
+Escolhi tons de lilás e rosa para a identidade visual do site. A proposta é utilizar este espaço para apresentar meu desenvolvimento na área de tecnologia e reunir os projetos que venho criando durante meus estudos.
+
+Pretendo continuar atualizando o portfólio conforme adquirir novos conhecimentos e desenvolver novos trabalhos.
+
+PORTFÓLIO PUBLICADO
+
+https://siqueiramichelle2004-cpu.github.io/Meu-portfolio/

@@ -184,3 +184,76 @@ h1 {
     text-align: center;
     font-size: 30px;
 }
+.conteudo p {
+    margin: 0 0 18px;
+    font-size: 16px;
+    color: var(--texto);
+}
+
+.botao-menor {
+    width: fit-content;
+    min-height: auto;
+    margin: 25px auto 0;
+    padding: 12px 24px;
+    font-size: 17px;
+}
+
+/* PROJETOS */
+
+.lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.projeto {
+    padding: 22px;
+    border: 1px solid rgba(233, 213, 255, 0.25);
+    border-radius: 16px;
+    background: rgba(168, 85, 247, 0.12);
+}
+
+.projeto h3 {
+    margin-top: 0;
+    color: var(--rosa-claro);
+    font-size: 21px;
+}
+
+.projeto p {
+    line-height: 1.6;
+}
+
+.tecnologias {
+    color: var(--lilas-claro);
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.projeto .botao {
+    min-height: 48px;
+    padding: 12px;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+/* AJUSTES PARA CELULAR */
+
+@media (max-width: 600px) {
+    .container {
+        padding-top: 30px;
+    }
+
+    .foto {
+        width: 150px;
+        height: 150px;
+    }
+
+    .conteudo {
+        padding: 20px;
+    }
+
+    .conteudo h2 {
+        font-size: 25px;
+    }
+}
