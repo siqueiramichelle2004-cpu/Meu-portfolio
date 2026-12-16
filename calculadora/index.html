@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Calculadora</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #281333, #160d20);
+        }
+
+        .calculadora {
+            width: 320px;
+            padding: 25px;
+            border-radius: 20px;
+            background: #382044;
+            box-shadow: 0 8px 25px #0005;
+        }
+
+        h1 {
+            color: #fce7f3;
+            text-align: center;
+            font-size: 24px;
+        }
+
+        #visor {
+            width: 100%;
+            height: 65px;
+            margin-bottom: 15px;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            background: #fce7f3;
+            color: #281333;
+            font-size: 28px;
+            text-align: right;
+        }
+
+        .botoes {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+        }
+
+        button {
+            height: 55px;
+            border: none;
+            border-radius: 10px;
+            background: #a855f7;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ec4899;
+        }
+
+        .operador {
+            background: #ec4899;
+        }
+
+        .igual {
+            grid-column: span 2;
+            background: #e879b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculadora">
+        <h1>Calculadora</h1>
+
+        <input type="text" id="visor" value="0" readonly>
+
+        <div class="botoes">
+            <button onclick="limpar()">C</button>
+            <button class="operador" onclick="adicionar('/')">÷</button>
+            <button class="operador" onclick="adicionar('*')">×</button>
+            <button class="operador" onclick="adicionar('-')">−</button>
+
+            <button onclick="adicionar('7')">7</button>
+            <button onclick="adicionar('8')">8</button>
+            <button onclick="adicionar('9')">9</button>
+            <button class="operador" onclick="adicionar('+')">+</button>
+
+            <button onclick="adicionar('4')">4</button>
+            <button onclick="adicionar('5')">5</button>
+            <button onclick="adicionar('6')">6</button>
+            <button onclick="adicionar('.')">.</button>
+
+            <button onclick="adicionar('1')">1</button>
+            <button onclick="adicionar('2')">2</button>
+            <button onclick="adicionar('3')">3</button>
+            <button onclick="adicionar('0')">0</button>
+
+            <button class="igual" onclick="calcular()">=</button>
+        </div>
+    </div>
+
+    <script>
+        const visor = document.getElementById("visor");
+        let expressao = "";
+
+        function adicionar(valor) {
+            expressao += valor;
+            visor.value = expressao;
+        }
+
+        function limpar() {
+            expressao = "";
+            visor.value = "0";
+        }
+
+        function calcular() {
+            try {
+                if (!expressao || !/^[0-9+\-*/. ]+$/.test(expressao)) {
+                    throw new Error();
+                }
+
+                const resultado = Function('"use strict"; return (' + expressao + ')')();
+
+                if (!Number.isFinite(resultado)) {
+                    throw new Error();
+                }
+
+                expressao = String(resultado);
+                visor.value = expressao;
+            } catch {
+                visor.value = "Erro";
+                expressao = "";
+            }
+        }
+    </script>
+
+</body>
+</html>

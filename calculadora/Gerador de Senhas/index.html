@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #281333, #160d20);
+        }
+
+        .container {
+            width: 350px;
+            padding: 30px;
+            border-radius: 20px;
+            background: #382044;
+            box-shadow: 0 8px 25px #0005;
+        }
+
+        h1 {
+            color: #fce7f3;
+            text-align: center;
+            font-size: 25px;
+        }
+
+        p {
+            color: #e9d5ff;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            text-align: center;
+            background: #fce7f3;
+            color: #281333;
+        }
+
+        label {
+            color: white;
+            display: block;
+            margin-top: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            margin-top: 12px;
+            border: none;
+            border-radius: 10px;
+            background: #a855f7;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ec4899;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Gerador de Senhas</h1>
+
+        <p>Crie uma senha de forma rápida e simples.</p>
+
+        <label for="tamanho">Tamanho da senha:</label>
+        <input type="number" id="tamanho" value="12" min="4" max="32">
+
+        <input type="text" id="senha" placeholder="Sua senha aparecerá aqui" readonly>
+
+        <button onclick="gerarSenha()">Gerar senha</button>
+        <button onclick="copiarSenha()">Copiar senha</button>
+    </div>
+
+    <script>
+        function gerarSenha() {
+            const tamanho = Number(document.getElementById("tamanho").value);
+            const campoSenha = document.getElementById("senha");
+
+            if (!Number.isInteger(tamanho) || tamanho < 4 || tamanho > 32) {
+                alert("Escolha um tamanho entre 4 e 32 caracteres.");
+                return;
+            }
+
+            const caracteres = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%&*";
+            const valores = new Uint32Array(tamanho);
+
+            crypto.getRandomValues(valores);
+
+            let senha = "";
+
+            for (let i = 0; i < tamanho; i++) {
+                senha += caracteres[valores[i] % caracteres.length];
+            }
+
+            campoSenha.value = senha;
+        }
+
+        async function copiarSenha() {
+            const campoSenha = document.getElementById("senha");
+
+            if (!campoSenha.value) {
+                alert("Gere uma senha primeiro!");
+                return;
+            }
+
+            try {
+                await navigator.clipboard.writeText(campoSenha.value);
+                alert("Senha copiada!");
+            } catch {
+                alert("Não foi possível copiar automaticamente. Selecione e copie a senha.");
+            }
+        }
+    </script>
+
+</body>
+</html>
+
