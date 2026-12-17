@@ -1,3 +1,4 @@
+
 # Portfólio — Michelle Siqueira Mendes
 
 ## Sobre mim
@@ -42,7 +43,7 @@ Também venho desenvolvendo conhecimentos relacionados à organização de arqui
 
 ## Meus projetos
 
-### 1. [Meu primeiro portfólio](https://siqueiramichelle2004-cpu.github.io/Meu-portfolio/)
+### 1. Meu primeiro portfólio
 
 Este foi um dos meus primeiros projetos pessoais na área de desenvolvimento web. Desenvolvi um site para apresentar minha trajetória, minha formação, meus estudos e os trabalhos realizados durante meu processo de aprendizagem.
 
@@ -54,7 +55,11 @@ O portfólio continua sendo atualizado conforme desenvolvo novos projetos e adqu
 
 **Tecnologias:** HTML5 e CSS3.
 
-### 2. [Formulário de Inscrição](https://siqueiramichelle2004-cpu.github.io/formulario-inscricao/)
+[Visualizar projeto](https://siqueiramichelle2004-cpu.github.io/Meu-portfolio/)
+
+[Consultar código-fonte no GitHub](https://github.com/siqueiramichelle2004-cpu/Meu-portfolio)
+
+### 2. Formulário de Inscrição
 
 Projeto desenvolvido em dupla durante as atividades do Programa Trilhas, com o objetivo de construir uma interface de cadastro e inscrição.
 
@@ -66,9 +71,11 @@ O projeto também proporcionou experiência com desenvolvimento colaborativo, or
 
 **Tecnologias:** HTML5, CSS3 e JavaScript.
 
+[Visualizar projeto](https://siqueiramichelle2004-cpu.github.io/formulario-inscricao/)
+
 [Consultar código-fonte no GitHub](https://github.com/siqueiramichelle2004-cpu/formulario-inscricao)
 
-### 3. [Calculadora](https://siqueiramichelle2004-cpu.github.io/Meu-portfolio/calculadora/)
+### 3. Calculadora
 
 A calculadora foi desenvolvida como um projeto pessoal para praticar lógica de programação e aprofundar meus conhecimentos em JavaScript.
 
@@ -80,9 +87,11 @@ O desenvolvimento contribuiu para ampliar minha compreensão sobre lógica, even
 
 **Tecnologias:** HTML5, CSS3 e JavaScript.
 
+[Visualizar projeto](https://siqueiramichelle2004-cpu.github.io/Meu-portfolio/calculadora/)
+
 [Consultar código-fonte no GitHub](https://github.com/siqueiramichelle2004-cpu/Meu-portfolio/tree/main/calculadora)
 
-### 4. [Meu Controle de Faturas](https://siqueiramichelle2004-cpu.github.io/meu-controle-faturas/)
+### 4. Meu Controle de Faturas
 
 Este projeto surgiu a partir de uma necessidade real: organizar e acompanhar uma fatura de cartão de crédito compartilhada entre diferentes pessoas, considerando compras, parcelamentos e pagamentos realizados ao longo dos meses.
 
@@ -97,6 +106,8 @@ Outro recurso desenvolvido foi a possibilidade de realizar backup e restauraçã
 Esse projeto foi especialmente importante para meu aprendizado, pois envolveu a transformação de uma necessidade cotidiana em uma solução digital, exigindo planejamento das funcionalidades, organização dos dados, implementação de regras de cálculo e desenvolvimento de uma interface prática para o usuário.
 
 **Tecnologias:** HTML5, CSS3 e JavaScript.
+
+[Visualizar projeto](https://siqueiramichelle2004-cpu.github.io/meu-controle-faturas/)
 
 [Consultar código-fonte no GitHub](https://github.com/siqueiramichelle2004-cpu/meu-controle-faturas)
 
