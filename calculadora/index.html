@@ -4,145 +4,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Calculadora</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #281333, #160d20);
-        }
-
-        .calculadora {
-            width: 320px;
-            padding: 25px;
-            border-radius: 20px;
-            background: #382044;
-            box-shadow: 0 8px 25px #0005;
-        }
-
-        h1 {
-            color: #fce7f3;
-            text-align: center;
-            font-size: 24px;
-        }
-
-        #visor {
-            width: 100%;
-            height: 65px;
-            margin-bottom: 15px;
-            padding: 10px;
-            border: none;
-            border-radius: 10px;
-            background: #fce7f3;
-            color: #281333;
-            font-size: 28px;
-            text-align: right;
-        }
-
-        .botoes {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-        }
-
-        button {
-            height: 55px;
-            border: none;
-            border-radius: 10px;
-            background: #a855f7;
-            color: white;
-            font-size: 20px;
-            cursor: pointer;
-        }
-
-        button:hover {
-            background: #ec4899;
-        }
-
-        .operador {
-            background: #ec4899;
-        }
-
-        .igual {
-            grid-column: span 2;
-            background: #e879b9;
-        }
-    </style>
+    <title>Meus Projetos | Michelle Siqueira Mendes</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="calculadora">
-        <h1>Calculadora</h1>
-
-        <input type="text" id="visor" value="0" readonly>
-
-        <div class="botoes">
-            <button onclick="limpar()">C</button>
-            <button class="operador" onclick="adicionar('/')">÷</button>
-            <button class="operador" onclick="adicionar('*')">×</button>
-            <button class="operador" onclick="adicionar('-')">−</button>
-
-            <button onclick="adicionar('7')">7</button>
-            <button onclick="adicionar('8')">8</button>
-            <button onclick="adicionar('9')">9</button>
-            <button class="operador" onclick="adicionar('+')">+</button>
-
-            <button onclick="adicionar('4')">4</button>
-            <button onclick="adicionar('5')">5</button>
-            <button onclick="adicionar('6')">6</button>
-            <button onclick="adicionar('.')">.</button>
-
-            <button onclick="adicionar('1')">1</button>
-            <button onclick="adicionar('2')">2</button>
-            <button onclick="adicionar('3')">3</button>
-            <button onclick="adicionar('0')">0</button>
-
-            <button class="igual" onclick="calcular()">=</button>
+    <header class="container pagina-interna">
+        <div class="perfil">
+            <img src="img/perfil.jpg" alt="Foto de Michelle Siqueira Mendes">
+            <div>
+                <h1>Michelle Siqueira Mendes</h1>
+                <p>Estudante de Desenvolvimento Front-end no Programa Trilhas</p>
+            </div>
         </div>
-    </div>
+    </header>
 
-    <script>
-        const visor = document.getElementById("visor");
-        let expressao = "";
+    <main class="container conteudo projetos">
 
-        function adicionar(valor) {
-            expressao += valor;
-            visor.value = expressao;
-        }
+        <h2>Meus projetos</h2>
 
-        function limpar() {
-            expressao = "";
-            visor.value = "0";
-        }
+        <p>
+            Estou construindo minha trajetória em Desenvolvimento Front-end
+            por meio de estudos, desafios e projetos práticos. Cada projeto
+            representa uma oportunidade de aplicar os conhecimentos adquiridos,
+            desenvolver novas habilidades e compreender melhor como funcionam
+            as tecnologias utilizadas na criação de páginas e aplicações web.
+            Nesta página, apresento alguns dos trabalhos que desenvolvi,
+            explicando suas propostas, funcionalidades, tecnologias utilizadas
+            e os conhecimentos que pratiquei durante a construção.
+        </p>
 
-        function calcular() {
-            try {
-                if (!expressao || !/^[0-9+\-*/. ]+$/.test(expressao)) {
-                    throw new Error();
-                }
+        <section class="cards">
 
-                const resultado = Function('"use strict"; return (' + expressao + ')')();
+            <article class="card">
+                <div class="miniatura miniatura-um"></div>
 
-                if (!Number.isFinite(resultado)) {
-                    throw new Error();
-                }
+                <h3>Meu primeiro portfólio</h3>
 
-                expressao = String(resultado);
-                visor.value = expressao;
-            } catch {
-                visor.value = "Erro";
-                expressao = "";
-            }
-        }
-    </script>
+                <p>
+                    Este foi um dos meus primeiros projetos pessoais na área
+                    de Desenvolvimento Front-end. A proposta foi criar um site
+                    para apresentar minha trajetória, minha formação, meus
+                    estudos e os projetos que venho desenvolvendo durante
+                    minha jornada de aprendizagem.
+                </p>
+
+                <p>
+                    O site foi estruturado com páginas que permitem conhecer
+                    um pouco mais sobre meu perfil, minha história e minhas
+                    experiências com desenvolvimento web. Também inclui uma
+                    área dedicada à apresentação dos meus projetos e links
+                    para minhas redes profissionais.
+                </p>
+
+                <p>
+                    Durante a construção, pratiquei a criação da estrutura
+                    de páginas com HTML, a organização dos elementos e a
+                    personalização visual com CSS. Também trabalhei na
+                    navegação entre páginas, na organização dos arquivos
+                    e na publicação do site utilizando o GitHub Pages.
+                </p>
+
+                <p>
+                    <strong>Tecnologias utilizadas:</strong>
+                    HTML5, CSS3, Git e GitHub.
+                </p>
+
+                <a href="https://github.com/siqueiramichelle2004-cpu/Meu-portfolio"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver código no GitHub
+                </a>
+            </article>
+
+            <article class="card">
+                <div class="miniatura miniatura-dois"></div>
+
+                <h3>Formulário de Inscrição</h3>
+
+                <p>
+                    O Formulário de Inscrição foi desenvolvido em dupla
+                    durante as atividades do Programa Trilhas, com o objetivo
+                    de colocar em prática os conhecimentos adquiridos em
+                    desenvolvimento Front-end.
+                </p>
+
+                <p>
+                    O projeto consiste em uma página de cadastro que permite
+                    ao usuário preencher suas informações de maneira organizada
+                    e intuitiva. Durante o desenvolvimento, trabalhamos na
+                    estruturação dos campos do formulário, na organização
+                    visual da página e na implementação de validações para
+                    verificar o preenchimento correto das informações.
+                </p>
+
+                <p>
+                    Além da construção da interface, o projeto utiliza
+                    JavaScript para adicionar interatividade e validar os
+                    dados inseridos pelo usuário. Essa atividade também
+                    proporcionou experiência com trabalho em dupla,
+                    organização do código e utilização do Git e GitHub
+                    para compartilhar e acompanhar as alterações.
+                </p>
+
+                <p>
+                    <strong>Tecnologias utilizadas:</strong>
+                    HTML5, CSS3 e JavaScript.
+                </p>
+
+                <a href="https://siqueiramichelle2004-cpu.github.io/formulario-inscricao/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visualizar projeto
+                </a>
+
+                |
+
+                <a href="https://github.com/siqueiramichelle2004-cpu/formulario-inscricao"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver código no GitHub
+                </a>
+            </article>
+
+            <article class="card">
+                <div class="miniatura"></div>
+
+                <h3>Calculadora</h3>
+
+                <p>
+                    A Calculadora é um projeto pessoal desenvolvido para
+                    praticar lógica de programação e compreender melhor
+                    como utilizar JavaScript para criar funcionalidades
+                    interativas em uma página web.
+                </p>
+
+                <p>
+                    A aplicação permite realizar operações matemáticas
+                    básicas, utilizando uma interface com botões e um
+                    espaço para apresentação dos números e resultados.
+                    A interação acontece diretamente na página, sem a
+                    necessidade de utilizar ferramentas externas para
+                    fazer os cálculos.
+                </p>
+
+                <p>
+                    Durante o desenvolvimento, pratiquei a criação dos
+                    elementos da interface com HTML, a estilização com
+                    CSS e a programação das operações e interações com
+                    JavaScript. Também trabalhei com eventos de clique
+                    e manipulação dos valores apresentados na tela.
+                </p>
+
+                <p>
+                    <strong>Tecnologias utilizadas:</strong>
+                    HTML5, CSS3 e JavaScript.
+                </p>
+
+                <a href="calculadora/index.html"
+                   target="_blank" rel="noopener noreferrer">
+                    Visualizar projeto
+                </a>
+
+                |
+
+                <a href="https://github.com/siqueiramichelle2004-cpu/Meu-portfolio/tree/main/calculadora"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver código no GitHub
+                </a>
+            </article>
+
+            <article class="card">
+                <div class="miniatura"></div>
+
+                <h3>Meu Controle de Faturas</h3>
+
+                <p>
+                    O Meu Controle de Faturas é uma aplicação que desenvolvi
+                    para solucionar uma necessidade real: organizar e
+                    acompanhar os valores de uma fatura de cartão de crédito
+                    compartilhada entre várias pessoas.
+                </p>
+
+                <p>
+                    A ferramenta permite cadastrar participantes, registrar
+                    compras, informar valores e quantidades de parcelas e
+                    acompanhar como os valores são distribuídos ao longo
+                    dos meses. O sistema realiza automaticamente o cálculo
+                    das parcelas e organiza as informações de acordo com
+                    o ciclo de fechamento da fatura.
+                </p>
+
+                <p>
+                    Também possui funcionalidades para registrar pagamentos,
+                    acompanhar quanto cada participante ainda precisa pagar
+                    e consultar previsões das próximas faturas. Dessa forma,
+                    é possível visualizar os valores por mês e acompanhar
+                    melhor os compromissos financeiros.
+                </p>
+
+                <p>
+                    Outra funcionalidade importante é a possibilidade de
+                    realizar backup e restaurar os dados, facilitando a
+                    transferência das informações entre dispositivos.
+                    A aplicação utiliza armazenamento local no navegador
+                    para manter os registros.
+                </p>
+
+                <p>
+                    Este projeto foi uma oportunidade de aplicar conhecimentos
+                    de programação na resolução de um problema do cotidiano,
+                    trabalhando com lógica, cálculos, organização de dados,
+                    manipulação de informações e criação de funcionalidades
+                    interativas.
+                </p>
+
+                <p>
+                    <strong>Tecnologias utilizadas:</strong>
+                    HTML5, CSS3 e JavaScript.
+                </p>
+
+                <a href="https://siqueiramichelle2004-cpu.github.io/meu-controle-faturas/"
+                   target="_blank" rel="noopener noreferrer">
+                    Visualizar projeto
+                </a>
+
+                |
+
+                <a href="https://github.com/siqueiramichelle2004-cpu/meu-controle-faturas"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver código no GitHub
+                </a>
+            </article>
+
+        </section>
+
+        <p>
+            <a href="index.html" class="botao">Voltar ao início</a>
+        </p>
+
+    </main>
 
 </body>
 </html>
